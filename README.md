@@ -167,7 +167,7 @@ RunService.RenderStepped:Connect(function()
             if not highlights[obj] then
                 local hl = Instance.new("Highlight")
                 hl.Adornee = obj
-                hl.FillTransparency = 0.5
+                hl.FillTransparency = 1
                 hl.OutlineTransparency = 0
                 hl.DepthMode = Enum.HighlightDepthMode.Occluded
                 hl.FillColor = color
